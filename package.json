@@ -167,5 +167,8 @@
     "tailwindcss-grid": "^1.2.1",
     "tslint-config-prettier": "^1.18.0",
     "typescript": "^3.7.4"
+  },
+  "resolutions": {
+    "cross-spawn": "^7.1.2"
   }
 }
